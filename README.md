@@ -13,6 +13,8 @@ This project demonstrates core data science skills applied to a real-world, publ
 
 The project is intentionally kept clean and focused — prioritising clarity and reproducibility over complexity.
 
+"I chose this dataset because I wanted to practise time series visualisation on real-world data with a clear narrative. Climate data is ideal — it's clean, well-documented, and the story it tells is unambiguous."
+
 ---
 
 ## Key Questions
